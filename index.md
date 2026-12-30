@@ -39,10 +39,6 @@ I am a Biology graduate with a concentration in Bioinformatics and a minor in Co
 - **Molecular Modeling:** QSAR, Molecular Docking (AutoDock, Schrödinger Maestro), Molecular Dynamics (GROMACS)
 - **Laboratory:** PCR and Primer Design, DNA Electrophoresis, Genomic DNA Extraction (Salting-out), Spectrophotometry, Nanodrop, Centrifugation, Blood Smear Preparation, ELISA, Aseptic Technique
 
-{: .small}
-{% endcapture %}
-
-{{ custom_content | markdownify }}
  ---
 
 ## Selected Projects
