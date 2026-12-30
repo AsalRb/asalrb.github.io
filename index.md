@@ -34,7 +34,7 @@ I am a Biology graduate with a concentration in Bioinformatics and a minor in Co
 - **Bioinformatics:** Bulk RNA-seq Analysis (DESeq2), Single-cell RNA-seq Analysis (Seurat), Systems Biology (WGCNA), Sequence Analysis (BLAST+, MMseqs2, Clustal Omega, CD-HIT, HMMER), Structural Alignment (TM-align), Reference Mapping (BWA, SAMtools), Genome Assembly (SPAdes, QUAST)
 - **Programming:** Python, R, Bash, SQL, C++, LaTeX
 - **Machine Learning:** PyTorch, Scikit-learn, TensorFlow/Keras, Transformers, Protein Language Models (ProtT5)
-- **Software Tools:** Cytoscape, IGV, UCSF Chimera, Open Babel, SnapGene, Oligo7, GenoPro, SPSS, EndNote
+- **Software Tools:** Cytoscape, IGV, Open Babel, SnapGene, Oligo7, GenoPro, SPSS, EndNote
 - **Version Control:** Git, GitHub
 - **Molecular Modeling:** QSAR, Molecular Docking (AutoDock, Schrödinger Maestro), Molecular Dynamics (GROMACS)
 - **Laboratory:** PCR and Primer Design, DNA Electrophoresis, Genomic DNA Extraction (Salting-out), Spectrophotometry, Nanodrop, Centrifugation, Blood Smear Preparation, ELISA, Aseptic Technique
