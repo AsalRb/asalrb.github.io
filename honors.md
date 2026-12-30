@@ -12,7 +12,7 @@ classes: wide smaller-font
   University of Tehran, 2025
 
 - **Awarded a full scholarship for the Computer Science minor**  
-  University of Tehran, 2022
+  University of Tehran, 2023
 
 - **Awarded a full scholarship for undergraduate studies**  
   University of Tehran, 2021
