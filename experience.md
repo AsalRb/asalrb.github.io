@@ -17,7 +17,7 @@ author_profile: true
 **School of Biology, College of Science, University of Tehran**, Jan 2025- Present <br> 
 <div style="text-align: justify; font-size: 20px;">
 <ul>
-  <li>Benchmarked <strong>Pseq2Sites</strong>, a CNN + attention model for sequence-based protein-ligand binding-site prediction, using scPDB and PDBbind datasets and ProtTrans embeddings; evaluated model feasibility, limitations, and potential methodological improvements. <a href="https://github.com/AsalRb/Benchmarking_Protein-Ligand_Binding_Site_Prediction_with_Pseq2Sites">GitHub</a></li>
+  <li><strong>Protein-Ligand Binding Site Prediction (Pseq2Sites):</strong> Benchmarked a pretrained CNN-attention model using ProtT5 embeddings across 1,502 records from COACH420, HOLO4K, and CSAR NRC-HiQ; investigated generalization through sequence overlap and pilot structural similarity analyses using MMseqs2 and TM-align. <a href="https://github.com/AsalRb/Benchmarking_Protein-Ligand_Binding_Site_Prediction_with_Pseq2Sites">GitHub</a></li>
 
   <li>Analyzed <strong>lncRNA-ion channel relationships in gastric cancer</strong> using TCGA-STAD RNA-seq data, differential expression analysis, and WGCNA to identify co-expression modules associated with clinical traits and prioritize candidate genes for further investigation. (Manuscript in preparation.) <a href="https://github.com/AsalRb/Exploring_Relationships_Between_Ion_Channels_and_lncRNAs_in_Gastric_Cancer">GitHub</a></li>
 </ul>
